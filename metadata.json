@@ -1,0 +1,8 @@
+
+{
+  "name": "Karachi Cadet School - KCS",
+  "description": "A premium, cinematic web experience for Karachi Cadet School, featuring Imperial Excellence design, advanced animations, and a comprehensive campus portal.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
